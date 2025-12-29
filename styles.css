@@ -1,0 +1,110 @@
+/* Body: fuente, fondo y altura completa */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  margin: 0;
+}
+
+/* --------------------
+   Header
+-------------------- */
+h1 {
+  color: #336699;
+  text-align: center;
+  margin-top: 20px;
+}
+
+/* --------------------
+   Main
+-------------------- */
+main {
+  max-width: 800px;
+  margin: 40px auto;
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+/* Imagen de portada */
+img {
+  display: block;
+  max-width: 200px; /* tamaño ideal para portada */
+  height: auto;
+  margin: 0 auto 20px;
+}
+
+/* Párrafos */
+p {
+  line-height: 1.6;
+  font-size: 16px;
+}
+
+/* Listas */
+ul {
+  margin-top: 10px;
+  margin-bottom: 20px;
+  padding-left: 20px;
+}
+
+li {
+  margin-bottom: 5px;
+}
+
+/* Enlaces */
+a {
+  display: inline-block;
+  margin: 15px 0;
+  color: #336699;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* --------------------
+   Clase resaltado
+-------------------- */
+.resaltado {
+  color: #cc0000;
+  font-weight: bold;
+}
+
+/* --------------------
+   Formulario
+-------------------- */
+form label {
+  display: block;
+  margin-top: 10px;
+}
+
+form input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+}
+
+form button {
+  margin-top: 15px;
+  padding: 10px;
+  background-color: #336699;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+form button:hover {
+  background-color: #254d73;
+}
+
+/* --------------------
+   Footer
+-------------------- */
+footer {
+  background-color: #333;
+  color: white;
+  padding: 15px;
+  text-align: center;
+  margin-top: 40px; /* espacio respecto al contenido */
+}
